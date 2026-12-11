@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2930 >>
+stream
+BT
+/F1 22 Tf 1 0 0 1 54 738 Tm (ALEX MORGAN) Tj
+/F1 11 Tf 1 0 0 1 54 716 Tm (Computer Science Student | Aspiring Software Developer) Tj
+/F1 9 Tf 1 0 0 1 54 698 Tm (Email: alex.morgan@example.com  |  GitHub: github.com/alexmorgan-dev  |  Austin, TX) Tj
+/F1 9 Tf 1 0 0 1 54 682 Tm (--------------------------------------------------------------------------------------------------------) Tj
+/F1 12 Tf 1 0 0 1 54 660 Tm (CAREER OBJECTIVE) Tj
+/F1 10 Tf 1 0 0 1 54 643 Tm (Motivated Computer Science undergraduate seeking a software engineering internship or entry-level) Tj
+/F1 10 Tf 1 0 0 1 54 629 Tm (developer role to apply strong fundamentals in data structures, algorithms, and full-stack web dev.) Tj
+/F1 12 Tf 1 0 0 1 54 598 Tm (EDUCATION) Tj
+/F1 10 Tf 1 0 0 1 54 581 Tm (B.S. in Computer Science & Engineering - State Institute of Technology \(2023 - 2027\)) Tj
+/F1 9 Tf 1 0 0 1 54 567 Tm (CGPA: 8.7 / 10.0  |  Relevant Coursework: DSA, DBMS, Operating Systems, Computer Networks) Tj
+/F1 10 Tf 1 0 0 1 54 550 Tm (Higher Secondary \(Class XII, Science\) - National Public Senior Secondary School \(2023\) - 92.4%) Tj
+/F1 12 Tf 1 0 0 1 54 519 Tm (TECHNICAL SKILLS) Tj
+/F1 10 Tf 1 0 0 1 54 502 Tm (Programming Languages: Java, Python, C) Tj
+/F1 10 Tf 1 0 0 1 54 487 Tm (Web Technologies: HTML5, CSS3, JavaScript \(ES6+\)) Tj
+/F1 10 Tf 1 0 0 1 54 472 Tm (Databases: MySQL, MongoDB) Tj
+/F1 10 Tf 1 0 0 1 54 457 Tm (Tools & Platforms: Git, GitHub, VS Code) Tj
+/F1 12 Tf 1 0 0 1 54 426 Tm (PROJECTS) Tj
+/F1 10 Tf 1 0 0 1 54 409 Tm (1. TaskFlow - Student Study & Task Tracker \(HTML, CSS, JavaScript\)) Tj
+/F1 9 Tf 1 0 0 1 54 395 Tm (   Responsive planner with category filters, deadline tracking, and LocalStorage persistence.) Tj
+/F1 10 Tf 1 0 0 1 54 377 Tm (2. CampusConnect - Peer Q&A Forum Backend \(Java, MySQL\)) Tj
+/F1 9 Tf 1 0 0 1 54 363 Tm (   Normalized relational schema and modular backend endpoints for student discussions.) Tj
+/F1 10 Tf 1 0 0 1 54 345 Tm (3. CodeSnap - Algorithm & Sorting Visualizer \(HTML, CSS, JavaScript\)) Tj
+/F1 9 Tf 1 0 0 1 54 331 Tm (   Interactive step-by-step visualizer for Bubble, Merge, and Quick Sort algorithms.) Tj
+/F1 10 Tf 1 0 0 1 54 313 Tm (4. BudgetBuddy - Personal Expense Analyzer \(Python, MongoDB\)) Tj
+/F1 9 Tf 1 0 0 1 54 299 Tm (   CLI expense tracker with monthly category summaries and CSV export support.) Tj
+/F1 12 Tf 1 0 0 1 54 268 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj
+/F1 10 Tf 1 0 0 1 54 251 Tm (- Responsive Web Design & Frontend Fundamentals \(FreeCodeCamp, 2025\)) Tj
+/F1 10 Tf 1 0 0 1 54 236 Tm (- Python Data Structures & Problem Solving \(Coursera, 2025\)) Tj
+/F1 10 Tf 1 0 0 1 54 221 Tm (- Relational Databases & SQL Essentials \(HackerRank, 2024\)) Tj
+/F1 10 Tf 1 0 0 1 54 206 Tm (- University Hackathon Finalist \(2025\) & 300+ DSA Problems Solved) Tj
+/F1 9 Tf 1 0 0 1 54 90 Tm ([Placeholder Resume - Replace assets/resume.pdf with your own resume PDF]) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3293
+%%EOF
